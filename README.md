@@ -1,4 +1,8 @@
-# AXE Performance
+<p align="center">
+  <img src="assets/axe-256.png" width="128" height="128" alt="AXE Performance logo">
+</p>
+
+<h1 align="center">AXE Performance</h1>
 
 A lightweight performance monitor and diagnostics tool for Windows 10 and 11 (64-bit).
 Dark, minimal and read-only by default: AXE never changes your system on its own.
